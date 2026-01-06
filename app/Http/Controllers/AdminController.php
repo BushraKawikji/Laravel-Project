@@ -9,6 +9,7 @@ use Symfony\Component\HttpKernel\Attribute\WithHttpStatus;
 
 class AdminController extends Controller
 {
+    private $isSent = false;
     public function dashboard()
     {
         $title = "Admin Dashboard";
@@ -40,6 +41,12 @@ class AdminController extends Controller
 
     public function store(Request $request)
     {
-        return $request->all();
+        $data = [
+            $name = $request->name,
+            $email = $request->email,
+            $message = $request->message,
+        ];
+        return redirect()->route('contact.result');
+        // return $data;
     }
 }

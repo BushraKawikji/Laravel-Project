@@ -21,3 +21,7 @@ Route::prefix('admin')->name('admin.')->group(function () {
 });
 Route::get('/contact', [AdminController::class, 'create'])->name('contact.create');
 Route::post('/contact', [AdminController::class, 'store'])->name('contact.store');
+Route::get('/contact/result', function () {
+    return view('contact-result');
+})->name('contact.result');
+
