@@ -24,7 +24,7 @@ class PageController extends Controller
     {
         $title = "Contact Page";
         $message = "Welcome to laravel controllers";
-        return view('contact', compact('title', 'message'));
+        return view('contact.contact', compact('title', 'message'));
     }
 
     public function user($name)

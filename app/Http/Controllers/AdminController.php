@@ -36,7 +36,7 @@ class AdminController extends Controller
     public function create()
     {
         $title = "Contact Us";
-        return view('contact', compact('title'));
+        return view('contact.contact', compact('title'));
     }
 
     public function store(Request $request)
@@ -46,7 +46,7 @@ class AdminController extends Controller
             $email = $request->email,
             $message = $request->message,
         ];
-        return redirect()->route('contact.result');
+        return redirect()->route('contact.result')->with('data', $data);
         // return $data;
     }
 }

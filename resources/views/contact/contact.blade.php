@@ -10,7 +10,7 @@
 
 <body>
     <h2>{{ $title }}</h2>
-    <form action="{{ route('contact.store') }}" method="POST">
+    <form action="{{ route('contact.contact.store') }}" method="POST">
         @csrf
         <input type="text" name="name" placeholder="name"><br>
         <input type="email" name="email" placeholder="email"><br>

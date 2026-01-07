@@ -9,7 +9,11 @@
 </head>
 
 <body>
-    <p>Form successfully sent!!!</p>
+    <form action="{{ route('feedback.store') }}" method="POST">
+        @csrf
+        <input type="text" name="feedback" placeholder="Feedback">
+        <button type="submit">Submit</button>
+    </form>
 </body>
 
 </html>
